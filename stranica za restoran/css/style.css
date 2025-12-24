@@ -1,0 +1,248 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-image: url(../restoran_atmosfera.jpg);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #811c1c;
+    padding: 15px 30px;
+}
+
+.navlinks {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: o;
+    padding: 0;
+}
+
+.navlinks, a{
+    color: white;
+    text-decoration: none;
+
+}
+
+.navlinks a:hover {
+    color: goldenrod;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 20px;
+    color: gold;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcometext {
+    background: #222;
+    border: 12px solid #811c1c;
+    border-radius: 5px; 
+    box-shadow: 
+    inset -1px 2px 2px #45021d;
+    padding: 2rem;
+    text-align: center;
+}
+
+.welcometext h1{
+    text-align: center;
+    color: white;
+    text-decoration: underline;
+}
+
+.contact {
+    padding: 2rem;
+    display: grid;
+    gap: 25px;
+    text-align: left;
+    background: #222;
+    border: 12px solid #811c1c;
+    border-radius: 5px; 
+    box-shadow: 
+    inset -1px 2px 2px #45021d;
+
+}
+
+.contact h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+    text-decoration: underline;
+
+}
+
+.contact-item {
+    display: grid;
+    grid-template-columns: 50px auto;
+    align-items: center;
+    column-gap: 15px;
+}
+
+.contact-item img {
+    width: 50px;
+    height: 50px;
+}
+
+.contact-item a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.aboutus {
+    margin: 80px auto;
+    width: 500px;
+    padding: 2rem;
+    text-align: center;
+    background: #222;
+    border: 12px solid #811c1c;
+    border-radius: 5px; 
+    box-shadow: inset -1px 2px 2px #45021d;
+}
+
+.aboutus h1 {
+    color: white;
+    text-decoration: underline;
+}
+
+.menucolumn {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.menu{
+    padding: 2rem;
+    margin: 20px auto;
+    max-width: 450px;
+    background: #222;
+    border: 12px solid #811c1c;
+    border-radius: 5px; 
+    box-shadow: inset -1px 2px 2px #45021d;
+}
+
+.menu1,
+.menu2,
+.wine {
+    flex: 1;
+    min-width: 250px;
+}
+
+.menu h1,
+.menu h2,
+.menu h3 {
+    text-align: center;
+    color: white;
+    text-decoration: underline;
+}
+
+.menu ul {
+    padding-left: 20px;
+}
+
+.menu ul li {
+    color: white;
+    line-height: 1.6;
+}
+
+.kreda {
+    font-family: 'Fredericka the Great', cursive;
+    text-decoration: underline;
+}
+
+.resbox {
+    min-height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    padding: 2rem;
+    display: grid;
+    gap: 20px;
+    max-width: 500px;
+    width: 100%;
+
+    background: #222;
+    border: 12px solid #811c1c;
+    border-radius: 8px;
+
+    box-shadow:
+        inset -1px 2px 2px #45021d,
+        0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 10px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.elem-group {
+    display: grid;
+    gap: 10px;
+}
+
+label {
+    color: #f1f1f1;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #811c1c;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #c0392b;
+    box-shadow: 0 0 5px rgba(255, 50, 50, 0.5);
+}
+
+button {
+    padding: 14px;
+    background: #811c1c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #a32626;
+    transform: scale(1.02);
+}
+
+#confirmation {
+    display: none;
+    color: #189e0e;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
+}
